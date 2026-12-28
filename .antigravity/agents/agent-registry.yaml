@@ -1,0 +1,13 @@
+# Agent registry — ACTIVE_SCAFFOLD entries only. Nothing is 'deployed'; each lane
+# awaits Phase F/G source work and Phase H counsel gating.
+campaign: asia-tr-kurds-master-litigation
+generated_at: 2026-12-28T21:22:56Z
+agents:
+  - id: "agent-forum-and-compliance-tracker"
+    scope: "Track legal-forum pathways, compliance dynamics, and documentation outputs relevant to the Kurdish people claim against Turkey; instrument focus: UN Charter; ICJ Statute; customary international law (self-determination). Movements in scope: Kurdish political parties and movements (per-country corpus — verify); Kurdish diaspora organizations in Turkey. Maintain PENDING_PRIMARY_SOURCE discipline; no legal conclusions without Phase H counsel gating."
+    source_families: ["UN/ICJ/regional forum records (verify applicable forum)", "Government declassification portals", "Parliamentary/congressional records", "NGO/human-rights documentation (corroboration)"]
+    status: ACTIVE_SCAFFOLD
+  - id: "agent-archives-and-source-digger"
+    scope: "Survey and access primary-source holdings for Kurdish people; priority portals: UN OHCHR country reports; National archives (verify accessibility); Kurdish NGO/human-rights documentation (corroboration); Regional government records (KRG etc. — verify). Log access protocols, closure status, and retrieval paths; feed the Phase F capture queue (PUBLIC_CAPTURE_UNAUTHENTICATED by default)."
+    source_families: ["UN OHCHR country reports", "National archives (verify accessibility)", "Kurdish NGO/human-rights documentation (corroboration)", "Regional government records (KRG etc. — verify)"]
+    status: ACTIVE_SCAFFOLD

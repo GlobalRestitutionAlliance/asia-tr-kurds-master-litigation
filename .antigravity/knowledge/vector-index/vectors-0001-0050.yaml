@@ -1,0 +1,21 @@
+# Vector index — SKELETONS derived 1:1 from README historical anchors. Zero asserted
+# content: every vector is PENDING_PRIMARY_SOURCE with null source hash. Upgrade only
+# via Phase F capture + Phase G citation population under
+# NO_VERIFIED_WITHOUT_LOCAL_HASHED_ARTIFACT.
+campaign: asia-tr-kurds-master-litigation
+generated_at: 2026-12-28T21:22:56Z
+vectors:
+  - vector_id: KUR-VEC-0001
+    title: "1920 Sèvres and 1923 Lausanne substitution (verify instruments)"
+    era: PENDING
+    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: null
+    linked_vectors: []
+    notes: "skeleton from README anchor; populate via Phase F/G"
+  - vector_id: KUR-VEC-0002
+    title: "1946 Mahabad Republic (cross-ref Iran repo — verify scope)"
+    era: PENDING
+    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: null
+    linked_vectors: []
+    notes: "skeleton from README anchor; populate via Phase F/G"
